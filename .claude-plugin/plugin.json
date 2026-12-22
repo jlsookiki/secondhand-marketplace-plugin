@@ -1,0 +1,24 @@
+{
+  "name": "secondhand-marketplace",
+  "displayName": "Secondhand Marketplace",
+  "version": "1.0.0",
+  "description": "Shop Facebook Marketplace, eBay, Depop and Poshmark from a conversation. Ask for what you want in plain words and get real listings near you, with prices, photos and a link to each one.",
+  "author": {
+    "name": "Sooks Labs LLC",
+    "url": "https://secondhandmcp.com"
+  },
+  "homepage": "https://secondhandmcp.com",
+  "repository": "https://github.com/jlsookiki/secondhand-marketplace-plugin",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://secondhandmcp.com/privacy",
+  "keywords": [
+    "facebook marketplace",
+    "ebay",
+    "depop",
+    "poshmark",
+    "secondhand",
+    "used",
+    "shopping"
+  ]
+}

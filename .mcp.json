@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "secondhand-marketplace": {
+      "type": "http",
+      "url": "https://secondhandmcp.com/mcp"
+    }
+  }
+}
