@@ -1,0 +1,25 @@
+{
+  "name": "secondhand-marketplace",
+  "displayName": "Secondhand Marketplace",
+  "version": "1.0.0",
+  "description": "Find used items for sale on Facebook Marketplace, eBay, Depop and Poshmark. Ask in plain words and get live listings with prices, photos and a link to each one.",
+  "author": {
+    "name": "Sooks Labs LLC",
+    "email": "support@secondhandmcp.com"
+  },
+  "homepage": "https://secondhandmcp.com",
+  "repository": "https://github.com/jlsookiki/secondhand-marketplace-plugin",
+  "license": "MIT",
+  "logo": "assets/icon-plate.png",
+  "keywords": [
+    "facebook marketplace",
+    "ebay",
+    "depop",
+    "poshmark",
+    "secondhand",
+    "used",
+    "shopping"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
